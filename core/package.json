@@ -1,6 +1,12 @@
 {
   "name": "core",
   "private": true,
-  "version": "0.0.0",
-  "type": "module"
+  "type": "module",
+  "exports": {
+    "./schemas/*": "./schemas/*",
+    "./constants/*": "./constants/*"
+  },
+  "peerDependencies": {
+    "zod": "^4"
+  }
 }
